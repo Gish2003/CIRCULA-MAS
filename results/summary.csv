@@ -1,0 +1,217 @@
+scenario_name,metric,strategy,mean,std,count,ci95
+contamination,Backlog (kg),centralized,63.73,4.77,20,2.09
+contamination,Backlog (kg),decentralized,65.18,5.45,20,2.39
+contamination,Backlog (kg),fixed,1.29,1.39,20,0.61
+contamination,Collection success (%),centralized,100.0,0.0,20,0.0
+contamination,Collection success (%),decentralized,100.0,0.0,20,0.0
+contamination,Collection success (%),fixed,100.0,0.0,20,0.0
+contamination,Contamination (%),centralized,5.86,0.45,20,0.2
+contamination,Contamination (%),decentralized,5.74,0.46,20,0.2
+contamination,Contamination (%),fixed,5.35,0.34,20,0.15
+contamination,Cost per kg (LKR),centralized,36.66,1.1,20,0.48
+contamination,Cost per kg (LKR),decentralized,32.37,0.78,20,0.34
+contamination,Cost per kg (LKR),fixed,37.06,2.63,20,1.15
+contamination,Demand met (%),centralized,90.49,0.65,20,0.29
+contamination,Demand met (%),decentralized,97.32,1.16,20,0.51
+contamination,Demand met (%),fixed,88.36,0.36,20,0.16
+contamination,Diversion rate (%),centralized,90.49,0.83,20,0.36
+contamination,Diversion rate (%),decentralized,90.96,0.96,20,0.42
+contamination,Diversion rate (%),fixed,86.34,1.52,20,0.66
+contamination,Landfilled (kg),centralized,6212.74,567.93,20,248.91
+contamination,Landfilled (kg),decentralized,5903.75,637.68,20,279.48
+contamination,Landfilled (kg),fixed,8966.33,1040.04,20,455.82
+contamination,Overflow (kg),centralized,0.0,0.0,20,0.0
+contamination,Overflow (kg),decentralized,0.0,0.0,20,0.0
+contamination,Overflow (kg),fixed,0.0,0.0,20,0.0
+contamination,Processing use (%),centralized,68.09,0.91,20,0.4
+contamination,Processing use (%),decentralized,69.55,0.87,20,0.38
+contamination,Processing use (%),fixed,66.87,1.11,20,0.49
+contamination,Quality index,centralized,88.28,0.9,20,0.39
+contamination,Quality index,decentralized,88.51,0.92,20,0.4
+contamination,Quality index,fixed,89.31,0.68,20,0.3
+contamination,Recovery time (days),centralized,27.2,0.41,20,0.18
+contamination,Recovery time (days),decentralized,27.0,0.0,20,0.0
+contamination,Recovery time (days),fixed,26.1,0.45,20,0.2
+contamination,Unsold compost (kg),centralized,1370.11,72.44,20,31.75
+contamination,Unsold compost (kg),decentralized,293.3,28.59,20,12.53
+contamination,Unsold compost (kg),fixed,1299.48,101.29,20,44.39
+demand_drop,Backlog (kg),centralized,42.03,4.74,20,2.08
+demand_drop,Backlog (kg),decentralized,34.34,5.56,20,2.44
+demand_drop,Backlog (kg),fixed,1.29,1.39,20,0.61
+demand_drop,Collection success (%),centralized,100.0,0.0,20,0.0
+demand_drop,Collection success (%),decentralized,100.0,0.0,20,0.0
+demand_drop,Collection success (%),fixed,100.0,0.0,20,0.0
+demand_drop,Contamination (%),centralized,6.48,0.59,20,0.26
+demand_drop,Contamination (%),decentralized,6.46,0.6,20,0.26
+demand_drop,Contamination (%),fixed,5.93,0.47,20,0.21
+demand_drop,Cost per kg (LKR),centralized,34.88,1.0,20,0.44
+demand_drop,Cost per kg (LKR),decentralized,30.3,0.92,20,0.4
+demand_drop,Cost per kg (LKR),fixed,36.95,2.47,20,1.08
+demand_drop,Demand met (%),centralized,94.92,0.09,20,0.04
+demand_drop,Demand met (%),decentralized,99.66,0.09,20,0.04
+demand_drop,Demand met (%),fixed,88.46,0.12,20,0.05
+demand_drop,Diversion rate (%),centralized,96.48,0.7,20,0.31
+demand_drop,Diversion rate (%),decentralized,98.22,0.98,20,0.43
+demand_drop,Diversion rate (%),fixed,87.42,1.68,20,0.74
+demand_drop,Landfilled (kg),centralized,2258.1,463.68,20,203.21
+demand_drop,Landfilled (kg),decentralized,1143.18,644.65,20,282.53
+demand_drop,Landfilled (kg),fixed,8260.44,1163.83,20,510.07
+demand_drop,Overflow (kg),centralized,1107.93,256.64,20,112.48
+demand_drop,Overflow (kg),decentralized,0.0,0.0,20,0.0
+demand_drop,Overflow (kg),fixed,442.65,244.55,20,107.18
+demand_drop,Processing use (%),centralized,74.04,0.83,20,0.36
+demand_drop,Processing use (%),decentralized,75.07,0.83,20,0.36
+demand_drop,Processing use (%),fixed,69.65,1.57,20,0.69
+demand_drop,Quality index,centralized,87.04,1.19,20,0.52
+demand_drop,Quality index,decentralized,87.09,1.2,20,0.53
+demand_drop,Quality index,fixed,88.14,0.94,20,0.41
+demand_drop,Recovery time (days),centralized,,,0,
+demand_drop,Recovery time (days),decentralized,,,0,
+demand_drop,Recovery time (days),fixed,,,0,
+demand_drop,Unsold compost (kg),centralized,2025.47,46.72,20,20.48
+demand_drop,Unsold compost (kg),decentralized,1534.32,98.72,20,43.26
+demand_drop,Unsold compost (kg),fixed,2466.51,68.4,20,29.98
+home_composting,Backlog (kg),centralized,29.57,3.68,20,1.61
+home_composting,Backlog (kg),decentralized,32.44,4.58,20,2.01
+home_composting,Backlog (kg),fixed,1.23,1.35,20,0.59
+home_composting,Collection success (%),centralized,100.0,0.0,20,0.0
+home_composting,Collection success (%),decentralized,100.0,0.0,20,0.0
+home_composting,Collection success (%),fixed,100.0,0.0,20,0.0
+home_composting,Contamination (%),centralized,6.56,0.58,20,0.25
+home_composting,Contamination (%),decentralized,6.47,0.58,20,0.26
+home_composting,Contamination (%),fixed,5.94,0.47,20,0.2
+home_composting,Cost per kg (LKR),centralized,32.95,1.3,20,0.57
+home_composting,Cost per kg (LKR),decentralized,29.47,0.89,20,0.39
+home_composting,Cost per kg (LKR),fixed,35.45,2.35,20,1.03
+home_composting,Demand met (%),centralized,90.5,0.62,20,0.27
+home_composting,Demand met (%),decentralized,97.31,1.27,20,0.56
+home_composting,Demand met (%),fixed,88.44,0.12,20,0.05
+home_composting,Diversion rate (%),centralized,97.88,0.75,20,0.33
+home_composting,Diversion rate (%),decentralized,98.29,0.91,20,0.4
+home_composting,Diversion rate (%),fixed,92.8,1.93,20,0.85
+home_composting,Landfilled (kg),centralized,1355.66,497.89,20,218.21
+home_composting,Landfilled (kg),decentralized,1097.1,602.81,20,264.19
+home_composting,Landfilled (kg),fixed,4730.3,1289.12,20,564.98
+home_composting,Overflow (kg),centralized,0.0,0.0,20,0.0
+home_composting,Overflow (kg),decentralized,0.0,0.0,20,0.0
+home_composting,Overflow (kg),fixed,9.42,34.09,20,14.94
+home_composting,Processing use (%),centralized,73.29,0.83,20,0.36
+home_composting,Processing use (%),decentralized,74.34,0.8,20,0.35
+home_composting,Processing use (%),fixed,71.12,1.25,20,0.55
+home_composting,Quality index,centralized,86.89,1.15,20,0.5
+home_composting,Quality index,decentralized,87.06,1.16,20,0.51
+home_composting,Quality index,fixed,88.13,0.93,20,0.41
+home_composting,Recovery time (days),centralized,,,0,
+home_composting,Recovery time (days),decentralized,,,0,
+home_composting,Recovery time (days),fixed,,,0,
+home_composting,Unsold compost (kg),centralized,1382.49,72.05,20,31.58
+home_composting,Unsold compost (kg),decentralized,312.28,31.85,20,13.96
+home_composting,Unsold compost (kg),fixed,1315.02,103.59,20,45.4
+normal,Backlog (kg),centralized,31.13,4.02,20,1.76
+normal,Backlog (kg),decentralized,34.34,5.56,20,2.44
+normal,Backlog (kg),fixed,1.29,1.39,20,0.61
+normal,Collection success (%),centralized,100.0,0.0,20,0.0
+normal,Collection success (%),decentralized,100.0,0.0,20,0.0
+normal,Collection success (%),fixed,100.0,0.0,20,0.0
+normal,Contamination (%),centralized,6.53,0.6,20,0.26
+normal,Contamination (%),decentralized,6.46,0.6,20,0.26
+normal,Contamination (%),fixed,5.94,0.46,20,0.2
+normal,Cost per kg (LKR),centralized,34.03,1.06,20,0.46
+normal,Cost per kg (LKR),decentralized,30.3,0.92,20,0.4
+normal,Cost per kg (LKR),fixed,35.17,2.33,20,1.02
+normal,Demand met (%),centralized,90.52,0.6,20,0.26
+normal,Demand met (%),decentralized,97.32,1.17,20,0.51
+normal,Demand met (%),fixed,88.45,0.11,20,0.05
+normal,Diversion rate (%),centralized,97.76,0.77,20,0.34
+normal,Diversion rate (%),decentralized,98.22,0.98,20,0.43
+normal,Diversion rate (%),fixed,92.55,1.96,20,0.86
+normal,Landfilled (kg),centralized,1441.62,512.92,20,224.8
+normal,Landfilled (kg),decentralized,1143.18,644.65,20,282.53
+normal,Landfilled (kg),fixed,4894.07,1309.21,20,573.78
+normal,Overflow (kg),centralized,0.0,0.0,20,0.0
+normal,Overflow (kg),decentralized,0.0,0.0,20,0.0
+normal,Overflow (kg),fixed,10.91,38.86,20,17.03
+normal,Processing use (%),centralized,73.93,0.85,20,0.37
+normal,Processing use (%),decentralized,75.07,0.83,20,0.36
+normal,Processing use (%),fixed,71.69,1.23,20,0.54
+normal,Quality index,centralized,86.95,1.2,20,0.52
+normal,Quality index,decentralized,87.09,1.2,20,0.53
+normal,Quality index,fixed,88.12,0.92,20,0.4
+normal,Recovery time (days),centralized,,,0,
+normal,Recovery time (days),decentralized,,,0,
+normal,Recovery time (days),fixed,,,0,
+normal,Unsold compost (kg),centralized,1383.56,71.92,20,31.52
+normal,Unsold compost (kg),decentralized,312.5,30.64,20,13.43
+normal,Unsold compost (kg),fixed,1317.39,103.57,20,45.39
+outage,Backlog (kg),centralized,44.41,5.62,20,2.46
+outage,Backlog (kg),decentralized,80.07,10.12,20,4.43
+outage,Backlog (kg),fixed,1.29,1.39,20,0.61
+outage,Collection success (%),centralized,100.0,0.0,20,0.0
+outage,Collection success (%),decentralized,99.97,0.06,20,0.03
+outage,Collection success (%),fixed,100.0,0.0,20,0.0
+outage,Contamination (%),centralized,6.51,0.56,20,0.25
+outage,Contamination (%),decentralized,6.43,0.57,20,0.25
+outage,Contamination (%),fixed,5.92,0.46,20,0.2
+outage,Cost per kg (LKR),centralized,34.53,1.04,20,0.46
+outage,Cost per kg (LKR),decentralized,30.89,0.94,20,0.41
+outage,Cost per kg (LKR),fixed,36.26,2.39,20,1.05
+outage,Demand met (%),centralized,89.01,0.57,20,0.25
+outage,Demand met (%),decentralized,96.29,1.06,20,0.47
+outage,Demand met (%),fixed,88.07,0.81,20,0.35
+outage,Diversion rate (%),centralized,95.47,1.02,20,0.45
+outage,Diversion rate (%),decentralized,96.59,1.07,20,0.47
+outage,Diversion rate (%),fixed,89.46,1.86,20,0.82
+outage,Landfilled (kg),centralized,2952.95,686.35,20,300.8
+outage,Landfilled (kg),decentralized,2212.24,715.58,20,313.62
+outage,Landfilled (kg),fixed,6923.21,1269.9,20,556.56
+outage,Overflow (kg),centralized,0.0,0.0,20,0.0
+outage,Overflow (kg),decentralized,0.0,0.0,20,0.0
+outage,Overflow (kg),fixed,0.0,0.0,20,0.0
+outage,Processing use (%),centralized,72.96,0.82,20,0.36
+outage,Processing use (%),decentralized,74.47,0.82,20,0.36
+outage,Processing use (%),fixed,69.61,1.32,20,0.58
+outage,Quality index,centralized,86.97,1.12,20,0.49
+outage,Quality index,decentralized,87.15,1.13,20,0.5
+outage,Quality index,fixed,88.17,0.91,20,0.4
+outage,Recovery time (days),centralized,19.5,2.59,20,1.13
+outage,Recovery time (days),decentralized,16.85,3.73,20,1.64
+outage,Recovery time (days),fixed,20.15,1.04,20,0.46
+outage,Unsold compost (kg),centralized,1305.36,72.43,20,31.75
+outage,Unsold compost (kg),decentralized,269.8,33.58,20,14.72
+outage,Unsold compost (kg),fixed,1247.86,90.73,20,39.76
+surge,Backlog (kg),centralized,207.98,18.8,20,8.24
+surge,Backlog (kg),decentralized,256.24,18.56,20,8.13
+surge,Backlog (kg),fixed,117.58,22.04,20,9.66
+surge,Collection success (%),centralized,93.85,0.82,20,0.36
+surge,Collection success (%),decentralized,92.31,0.82,20,0.36
+surge,Collection success (%),fixed,96.52,0.87,20,0.38
+surge,Contamination (%),centralized,6.54,0.59,20,0.26
+surge,Contamination (%),decentralized,6.49,0.6,20,0.26
+surge,Contamination (%),fixed,5.95,0.47,20,0.21
+surge,Cost per kg (LKR),centralized,32.51,0.99,20,0.44
+surge,Cost per kg (LKR),decentralized,28.75,0.81,20,0.36
+surge,Cost per kg (LKR),fixed,33.56,2.11,20,0.93
+surge,Demand met (%),centralized,90.52,0.6,20,0.26
+surge,Demand met (%),decentralized,97.32,1.17,20,0.51
+surge,Demand met (%),fixed,88.46,0.11,20,0.05
+surge,Diversion rate (%),centralized,88.88,1.31,20,0.57
+surge,Diversion rate (%),decentralized,89.84,1.29,20,0.56
+surge,Diversion rate (%),fixed,84.34,2.04,20,0.9
+surge,Landfilled (kg),centralized,8203.27,1040.1,20,455.85
+surge,Landfilled (kg),decentralized,7500.17,1014.73,20,444.73
+surge,Landfilled (kg),fixed,11599.5,1622.36,20,711.03
+surge,Overflow (kg),centralized,0.0,0.0,20,0.0
+surge,Overflow (kg),decentralized,0.0,0.0,20,0.0
+surge,Overflow (kg),fixed,14.48,49.63,20,21.75
+surge,Processing use (%),centralized,76.02,0.81,20,0.36
+surge,Processing use (%),decentralized,77.51,0.76,20,0.33
+surge,Processing use (%),fixed,73.61,1.22,20,0.53
+surge,Quality index,centralized,86.93,1.19,20,0.52
+surge,Quality index,decentralized,87.01,1.2,20,0.52
+surge,Quality index,fixed,88.11,0.94,20,0.41
+surge,Recovery time (days),centralized,19.1,0.31,20,0.13
+surge,Recovery time (days),decentralized,19.35,0.49,20,0.21
+surge,Recovery time (days),fixed,18.75,0.44,20,0.19
+surge,Unsold compost (kg),centralized,1383.72,71.87,20,31.5
+surge,Unsold compost (kg),decentralized,312.87,30.58,20,13.4
+surge,Unsold compost (kg),fixed,1317.91,103.56,20,45.39

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# local presentation and working files
+*.pptx
+HANDOVER.md
+docs/demo_script.*
